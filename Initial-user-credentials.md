@@ -1,0 +1,12 @@
+|Email|Password|Role|
+|-----|--------|----|
+|juan@saprevamped.com|$ecretP@ss1|Requestor|
+|maria@saprevamped.com|$ecretP@ss2|Requestor|
+|carlos@saprevamped.com|$ecretP@ss3|Reviewer|
+|lucia@saprevamped.com|$ecretP@ss4|Reviewer|
+|john.smith@saprevamped.com|$ecretP@ss5|Approver|
+|emma.smithson@saprevamped.com|$ecretP@ss6|Approver|
+|michael.johnson@saprevamped.com|$ecretP@ss7|Specialist|
+|sophia.johnston@saprevamped.com|$ecretP@ss8|Specialist|
+|kevin.wang@saprevamped.com|$ecretP@ss13|Admin|
+|mia.wangson@saprevamped.com|$ecretP@ss14|Admin|
